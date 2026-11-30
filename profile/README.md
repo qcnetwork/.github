@@ -45,7 +45,6 @@ Paket dan harga terbaru ada di [qcnetwork.net/#pricing](https://qcnetwork.net/#p
 | **Nomor AS** | [AS142639](https://bgp.he.net/AS142639) · [PeeringDB](https://www.peeringdb.com/net/41624) |
 | **Internet exchange** | Jakarta IX · IIX |
 | **Keanggotaan** | APJII · IDNIC |
-| **Mitra** | Fiberstar · MVNET · JLM · TIS · YAMNET · Tracert Network Nusantara |
 | **Tools publik** | [Speed Test](https://qcnetwork.net/tools/speedtest) · [DNS Checker](https://qcnetwork.net/tools/dnscheck) · [Looking Glass](https://lg.qcnetwork.net) |
 
 ## Di GitHub ini
